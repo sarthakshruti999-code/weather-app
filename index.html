@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather app</title>
+    <style>
+        body {
+    background-image: url('https://i.pinimg.com/474x/1e/fc/09/1efc099514a41cc4029f37fe42d867a5.jpg');
+   
+  }
+  .box1{
+    border: 2px solid;
+    outline: 2px;
+    padding: 20px;
+    border-radius: 20px;
+    /* border-style: dotted; */
+    box-shadow: 20px;
+    background: rgba(255, 255, 255, 0.1);
+      box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: rgb(3, 3, 3);
+  }
+        *{
+            padding: 0px;
+            margin: 0px;
+        }
+        .container{
+            justify-content: center;
+          align-items: center;
+            background-image: url('data:image/jpeg;base64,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');
+         background-size: cover;
+         backface-visibility: inherit;
+    
+         
+          
+            width: 100%;
+            height: 100vh;
+            background-color: palevioletred;
+            display: flex;
+         
+            color: black;
+            padding: 50px;
+           
+        }
+        .temp{
+           font-size: xxx-large;
+        }
+        .location{
+            font-size: 2rem;
+        }
+        .dateandtime{
+            font-size: 2rem;
+        }
+        .condition{
+            margin: 0.2rem;
+        }
+        nav{
+            height: 100px;
+         margin: 5rem;
+            
+        }
+        nav input {
+            height: 30px;
+        }
+        nav button{
+            height: 30px;
+            padding: 0.5rem 1rem;
+  border: none;
+  background-color: #f7e7e7;
+  color: #333;
+  font-weight: bold;
+  border-radius: 0 10px 10px 0;
+  cursor: pointer;
+  transition: background 0.3s;
+        }
+        .search_area{
+            padding: 1rem 0;
+            outline: none;
+            border: none;
+            color: black;
+            background-color: transparent;
+            font-size: 1.1rem;
+            border-bottom: 2px solid black;
+        }
+        nav form button{
+            background-color: white;
+            margin-top: 1rem;
+            font-size: 1.1rem;
+            outline: none;
+            border: none;
+            cursor: pointer;
+            
+        }
+        container-img{
+            width: 100%;
+            height: 100vh;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+       
+ 
+        <div class="box1">
+        <div class="temp"><p>20</p>
+        </div>
+        <div class="location"><p>indore</p></div>
+        <div class=" dateandtime"><p>20:08 monday 2025-07-16</p></div>
+        <div class="condition"><p>mist</p></div>
+        </div>
+   <div class="box2">
+    <form> <nav>
+            <input type="text" placeholder="search for a location" class='search_area'>
+            <button type="submit">search button</button>
+        </nav>
+    </form>
+   </div>
+    </div>
+  <script src="script.js2"></script>
+</body>
+</html>

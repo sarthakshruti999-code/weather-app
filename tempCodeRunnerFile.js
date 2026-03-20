@@ -1,0 +1,1 @@
+http://api.weatherapi.com/v1/current.json?key=3380b13027da4ec1bf083350251707&q=${target}&aqi=no`
